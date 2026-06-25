@@ -1,0 +1,5 @@
+.contenedor{
+    display: grid;
+    width: 600px;  height: 400px;
+    place-content: center;
+}

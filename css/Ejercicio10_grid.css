@@ -1,0 +1,13 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: 175px 2fr 1fr;
+    grid-template-areas:
+    "header header header"
+    "sidenar main main"
+    "footer footer footer" ;
+    gap: 10px;
+}
+.cabecera  { grid-area: header;  }
+.sidebar   { grid-area: sidebar; }
+.principal { grid-area: main;    }
+.pie       { grid-area: footer;  }

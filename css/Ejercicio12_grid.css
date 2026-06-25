@@ -1,0 +1,6 @@
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  grid-auto-rows: 175px;  
+  gap: 15px;
+}

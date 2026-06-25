@@ -1,0 +1,9 @@
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+}
+.destacada {
+  grid-column: 1 / 3;
+}

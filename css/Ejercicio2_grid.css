@@ -1,0 +1,4 @@
+.contenedo{
+    grid-template-columns: max-content;
+    grid-template-rows: min-content;
+}

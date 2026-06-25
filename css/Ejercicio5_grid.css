@@ -1,0 +1,14 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: 200px 1fr 100px;
+}
+
+.caja{
+    background-color: blueviolet;
+    color: blanchedalmond;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border: 2px solid yellow;
+}
